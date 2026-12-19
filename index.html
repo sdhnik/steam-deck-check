@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Deck Check · Діагностика сховища Steam Deck</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0d121b;color:#f2f6ff;font:16px/1.5 system-ui,sans-serif}
+main{width:min(1100px,91vw);margin:auto}
+header,footer,.brand,.links,.btn,.lock{display:flex;align-items:center}
+header,footer{justify-content:space-between;padding:20px 0}
+header{border-bottom:1px solid #2a3444}
+.brand{font-weight:780;letter-spacing:-.7px;font-size:21px;gap:12px}
+.brand:before{content:'';width:14px;height:14px;border:6px solid #84efc2;border-right-color:#355643;border-radius:50%;transform:rotate(-45deg)}
+a{color:#b4d7ff;text-underline-offset:4px}
+a:hover{color:white}
+a:focus-visible,summary:focus-visible{outline:3px solid #84efc2;outline-offset:6px}
+.lock{gap:9px;font-size:15px;text-decoration:none}
+.hero{display:grid;grid-template-columns:1.13fr 1fr;align-items:center;padding:clamp(28px,5vw,68px) 0}
+.tag,small{font:600 12px/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.5px;color:#84efc2}
+h1{font-size:clamp(36px,4.35vw,62px);letter-spacing:-.055em;line-height:1.08;margin:14px 0 16px}
+p{color:#b9c6d9;margin:0;max-width:49ch}
+.links{gap:19px;flex-wrap:wrap;margin:24px 0 12px}
+.btn{color:#071e18;background:#84efc2;text-decoration:none;padding:15px 21px;gap:12px;border-radius:12px;font-weight:720}
+.btn:hover{background:#b4ffdc;color:#071e18}
+.art{width:100%;height:auto}
+ol{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;padding:0;list-style:none;margin:0 0 22px}
+li{border-top:1px solid #39465b;padding:18px 0 0}
+h2{font-size:19px;line-height:1.25;letter-spacing:-.5px;margin:6px 0 9px}
+li p,details p{font-size:15px}
+b{color:#ecf2ff}
+summary{cursor:pointer;padding:15px 0;color:#d9e7fb}
+details{border-top:1px solid #2a3444}
+details p{max-width:85ch;padding-bottom:18px}
+footer{font-size:14px;color:#99aac5;gap:16px;border-top:1px solid #2a3444}
+@media(max-width:780px){.hero{grid-template-columns:1fr}.art{display:none}ol{grid-template-columns:1fr;gap:16px}header{padding:14px 0}.brand{font-size:19px}.lock{font-size:14px}.links{gap:15px}li p{max-width:none}footer{flex-wrap:wrap}}
+</style></head>
+<body><main>
+<header><span class="brand">Deck Check</span>
+<a class="lock" href="https://github.com/sdhnik/steam-deck-reports"><svg width="17" height="19" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="8" width="14" height="10" rx="2"/><path d="M5 8V6a4 4 0 0 1 8 0v2M9 12v3"/></svg>Мої звіти ↗</a></header>
+<section class="hero"><div>
+<span class="tag">SteamOS &nbsp; / &nbsp; Desktop Mode</span>
+<h1>Що займає місце<br>на Steam Deck?</h1>
+<p>Перевір розмір ігор, версій Proton і кешів. Скрипт збереже звіт на робочому столі, нічого не видалить і не надішле.</p>
+<div class="links"><a class="btn" href="./Deck-Check.zip" download><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Завантажити ZIP</a><a href="https://github.com/sdhnik/steam-deck-check/blob/main/Deck-Check.sh">Код скрипта ↗</a></div>
+</div>
+<svg class="art" viewBox="0 0 500 294" fill="none" aria-hidden="true">
+<defs><radialGradient id="glow"><stop stop-color="#335685" stop-opacity=".75"/><stop offset="1" stop-color="#0d121b" stop-opacity="0"/></radialGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#6c93cd" opacity=".32"/></pattern></defs>
+<ellipse cx="250" cy="150" rx="250" ry="145" fill="url(#glow)"/><path fill="url(#grid)" d="M30 0h445v292H30z"/>
+<g transform="rotate(-7 250 147)" stroke="#7993b9" stroke-width="1.7">
+<rect x="34" y="66" width="432" height="177" rx="49" fill="#111928" stroke="#283c54"/>
+<rect x="34" y="58" width="432" height="177" rx="49" fill="#19273b"/>
+<rect x="114" y="69" width="272" height="155" rx="10" fill="#0c121d" stroke="#455e82"/>
+<circle cx="81" cy="104" r="17"/><circle cx="81" cy="104" r="11"/>
+<path d="M61 139h9v-9h9v9h9v9h-9v9h-9v-9h-9z"/>
+<rect x="63" y="169" width="36" height="36" rx="6"/><rect x="401" y="169" width="36" height="36" rx="6"/>
+<circle cx="413" cy="140" r="17"/><circle cx="413" cy="140" r="11"/>
+<circle cx="429" cy="83" r="5"/><circle cx="442" cy="96" r="5"/><circle cx="416" cy="96" r="5"/><circle cx="429" cy="109" r="5"/>
+<g stroke-width="13" transform="rotate(-90 191 146)">
+<circle cx="191" cy="146" r="43" stroke="#283749"/>
+<circle cx="191" cy="146" r="43" stroke="#84efc2" stroke-dasharray="111 170"/>
+<circle cx="191" cy="146" r="43" stroke="#7babff" stroke-dasharray="70 220" stroke-dashoffset="-118"/>
+<circle cx="191" cy="146" r="43" stroke="#ac96fa" stroke-dasharray="40 235" stroke-dashoffset="-195"/>
+</g>
+<g stroke-width="8" stroke-linecap="round"><path d="M266 112h78" stroke="#84efc2"/><path d="M266 135h56" stroke="#7babff"/><path d="M266 158h39" stroke="#ac96fa"/><path d="M266 181h26" stroke="#465b76"/></g>
+</g></svg></section>
+<ol>
+<li><small>01 / Steam Deck</small><h2>Запусти перевірку</h2><p>У Dolphin розпакуй архів. Двічі натисни <b>Deck-Check.sh</b> і вибери <b>Execute</b>. Дочекайся звіту.</p></li>
+<li><small>02 / GitHub</small><h2>Збережи копію</h2><p>Переглянь звіт і натисни <a href="https://github.com/sdhnik/steam-deck-reports/upload/main">Відкрити GitHub</a>. Перевір позначку <b>Private</b>. Вибери <b>Deck-Report-…txt</b> з робочого столу й натисни <b>Commit changes</b>.</p></li>
+<li><small>03 / Комп’ютер</small><h2>Відкрий звіт на ПК</h2><p>Увійди в той самий акаунт GitHub. У розділі <a href="https://github.com/sdhnik/steam-deck-reports">Мої звіти</a> вибери файл за датою. Скопіюй текст або завантаж файл.</p></li>
+</ol>
+<details><summary>Скрипт відкрився в редакторі чи не запускається?</summary><p>У Dolphin натисни правою кнопкою або лівим тригером на розпакованому файлі. Вибери <b>Properties → Permissions → Is executable</b>, підтвердь і запусти файл знову. Для перевірки потрібні Bash, Python 3 і GNU du. Якщо вікна з кнопкою немає, відкрий GitHub за посиланням у кроці 02.</p></details>
+<details><summary>Хто побачить дані?</summary><p>Звіт містить назви ігор, ідентифікатори застосунків Steam та розміри папок. Сторінка не читає звіт. Завантаження доступне власнику сховища та тим, кому він надав право запису. Перед підтвердженням перевір назву <b>steam-deck-reports</b> і позначку <b>Private</b>. У приватному репозиторії файл залишиться в історії Git. Якщо бачиш помилку 404, перевір акаунт або залиш звіт на пристрої.</p></details>
+<footer><span>Deck Check &nbsp; / &nbsp; v1.0</span><a href="https://github.com/sdhnik/steam-deck-check">Проєкт на GitHub ↗</a></footer>
+</main></body></html>
